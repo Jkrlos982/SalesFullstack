@@ -1,0 +1,29 @@
+# Challenge docs (private)
+IMPLEMENTATION_PLAN.md
+Sales Challenge (2).pdf
+*.pdf
+
+# Environment files
+.env
+backend/.env
+
+# Backend
+backend/vendor/
+backend/storage/logs/*.log
+backend/bootstrap/cache/*.php
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/storage/framework/cache/data/*
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
